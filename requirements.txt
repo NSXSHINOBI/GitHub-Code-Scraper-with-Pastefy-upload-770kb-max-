@@ -1,0 +1,23 @@
+# GitHub Code Scraper - Python Dependencies
+# Install with: pip install -r requirements.txt
+# Then run: playwright install chromium
+
+# Cloudflare bypass for HTTP requests (raw file downloads)
+cloudscraper>=1.2.71
+
+# Browser automation (primary search-page loader)
+undetected-chromedriver>=3.5.5
+selenium>=4.15.0
+
+# Browser automation fallback (with stealth)
+playwright>=1.40.0
+playwright-stealth>=1.0.6
+
+# Rotating user-agent strings
+fake-useragent>=1.4.0
+
+# Exponential backoff retry decorators
+backoff>=2.2.1
+
+# Modern GUI framework
+customtkinter>=5.2.1
